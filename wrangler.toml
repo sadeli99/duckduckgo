@@ -1,0 +1,5 @@
+name = "duckduckgo"
+compatibility_date = "2023-12-01"
+
+[vars]
+apikey = "UiLuI1HxcEfEMyhftf3mWOnAJLAHc4na98TMH8vK"
